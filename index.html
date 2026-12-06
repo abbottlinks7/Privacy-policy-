@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HabitPulse - Privacy Policy</title>
+<meta name="description" content="Privacy Policy for HabitPulse, an offline habit tracker for Android. The app collects no personal data.">
+<style>
+  :root {
+    --bg1: #f1eeff;
+    --bg2: #e6f7f2;
+    --card: #ffffff;
+    --text: #1b1b2f;
+    --muted: #6b6b82;
+    --primary: #6c5ce7;
+    --primary-soft: #ece9ff;
+    --line: #e7e5f4;
+    --good: #00b894;
+    --good-soft: #e3f8f2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg1: #12111c;
+      --bg2: #171a2b;
+      --card: #232338;
+      --text: #edebff;
+      --muted: #a9a8c0;
+      --primary: #b0a4ff;
+      --primary-soft: #2d2860;
+      --line: #34344f;
+      --good: #55e6c1;
+      --good-soft: #1b3a35;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg1), var(--bg2)) fixed;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+  header.hero {
+    background: linear-gradient(135deg, #6c5ce7, #8e7cf8);
+    color: #fff;
+    border-radius: 28px;
+    padding: 32px 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 30px rgba(108, 92, 231, .28);
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo {
+    width: 52px; height: 52px; border-radius: 16px;
+    background: rgba(255,255,255,.18);
+    display: grid; place-items: center;
+  }
+  .logo svg { width: 32px; height: 32px; }
+  header.hero h1 { margin: 0; font-size: 1.9rem; line-height: 1.2; }
+  header.hero p { margin: 14px 0 0; opacity: .92; }
+  .meta { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: rgba(255,255,255,.2);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: .85rem;
+    font-weight: 600;
+  }
+  .summary {
+    background: var(--good-soft);
+    border: 1px solid var(--good);
+    border-radius: 20px;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+  }
+  .summary h2 { margin: 0 0 6px; font-size: 1.1rem; color: var(--good); }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  nav.toc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 16px 22px;
+    margin-bottom: 20px;
+  }
+  nav.toc strong { display: block; margin-bottom: 6px; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+  nav.toc a { color: var(--primary); text-decoration: none; font-weight: 500; }
+  nav.toc a:hover { text-decoration: underline; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 24px;
+    margin-bottom: 16px;
+  }
+  section h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+    display: flex; align-items: center; gap: 10px;
+  }
+  section h2 .num {
+    flex: none;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--primary-soft); color: var(--primary);
+    display: grid; place-items: center;
+    font-size: .85rem; font-weight: 700;
+  }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: .95rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--primary-soft); color: var(--primary); }
+  th:first-child { border-top-left-radius: 12px; }
+  th:last-child { border-top-right-radius: 12px; }
+  .table-scroll { overflow-x: auto; }
+  a { color: var(--primary); }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 28px; }
+  @media (max-width: 560px) {
+    nav.toc ol { columns: 1; }
+    header.hero { padding: 26px 20px; }
+    header.hero h1 { font-size: 1.6rem; }
+    section { padding: 18px; }
+  }
+  @media print {
+    body { background: #fff; color: #000; }
+    header.hero { background: #fff; color: #000; box-shadow: none; border: 1px solid #ccc; }
+    .chip { background: #eee; }
+    section, nav.toc, .summary { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 17h6l3-9 5 17 4-11 2 3h6"/>
+        </svg>
+      </div>
+      <h1>HabitPulse Privacy Policy</h1>
+    </div>
+    <p>This policy explains how the HabitPulse app for Android handles your information. The short version: it does not collect any.</p>
+    <div class="meta">
+      <span class="chip">Effective date: December 6, 2026</span>
+      <span class="chip">Package: com.abbottlinks.habitpulse</span>
+    </div>
+  </header>
+
+  <div class="summary">
+    <h2>Summary</h2>
+    <ul>
+      <li>HabitPulse collects no personal data.</li>
+      <li>Your habits and check-ins are stored only on your device.</li>
+      <li>The app has no internet access and requests no permissions.</li>
+      <li>No account, no analytics, no tracking, no third-party services.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#about">About this policy</a></li>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#local">Data stored on your device</a></li>
+      <li><a href="#permissions">Permissions</a></li>
+      <li><a href="#third">Third parties and services</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#control">Your control and deletion</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <section id="about">
+    <h2><span class="num">1</span>About this policy</h2>
+    <p>HabitPulse ("the app", "we") is a habit tracking app for Android published by Abbott Links. This Privacy Policy applies to the HabitPulse app distributed through Google Play.</p>
+  </section>
+
+  <section id="collect">
+    <h2><span class="num">2</span>Information we collect</h2>
+    <p><strong>We do not collect, transmit, sell or share any personal information.</strong> The app does not ask you to create an account or sign in, and it never sends data to us or to anyone else.</p>
+    <p>Because the app has no server and no internet permission, we have no technical way of receiving your habit data.</p>
+  </section>
+
+  <section id="local">
+    <h2><span class="num">3</span>Data stored on your device</h2>
+    <p>To work, the app saves the following information in its private storage area on your phone:</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Purpose</th><th>Where it lives</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Habit names, icons and color tags that you enter</td><td>Show your habit list</td><td>Private app storage on your device only</td></tr>
+          <tr><td>Dates on which you marked a habit as done</td><td>Calculate streaks and consistency</td><td>Private app storage on your device only</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">Other apps cannot read this storage on a normal, unmodified device. The app has automatic cloud backup turned off, so this data is not uploaded to any backup service by the app.</p>
+  </section>
+
+  <section id="permissions">
+    <h2><span class="num">4</span>Permissions</h2>
+    <p>HabitPulse requests <strong>no Android permissions</strong>. In particular, it does not use:</p>
+    <ul>
+      <li>Internet or network access</li>
+      <li>Location, camera, microphone or contacts</li>
+      <li>Photos, files or shared storage</li>
+      <li>Advertising ID or device identifiers</li>
+    </ul>
+  </section>
+
+  <section id="third">
+    <h2><span class="num">5</span>Third parties and services</h2>
+    <p>The app contains no advertising, no analytics, no crash-reporting service, no social login and no other third-party service that collects data. Nothing about your use of the app is shared with third parties.</p>
+    <p>Google Play, which you use to download the app, has its own privacy policy that applies to your use of the store.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">6</span>Children</h2>
+    <p>Because the app collects no personal information from anyone, it does not knowingly collect information from children. The app is a general-purpose habit tracker and contains no social features, chat or user-generated content that is shared with others.</p>
+  </section>
+
+  <section id="control">
+    <h2><span class="num">7</span>Your control and deletion</h2>
+    <p>You are in full control of your data:</p>
+    <ul>
+      <li>Edit or delete any habit from the menu on its card. Deleting a habit also removes its history.</li>
+      <li>Clear the app's storage in your phone's Settings, under Apps, then HabitPulse, then Storage.</li>
+      <li>Uninstall the app to remove all of its data from your device.</li>
+    </ul>
+    <p>Because we hold no copy of your data, there is nothing for us to access, export or erase on our side.</p>
+  </section>
+
+  <section id="security">
+    <h2><span class="num">8</span>Security</h2>
+    <p>Your data is kept in the app's private storage, which is protected by the Android operating system. Since nothing is transmitted over a network, there is no data in transit to intercept. Keeping your device updated and protected with a screen lock helps keep your information safe.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">9</span>Changes to this policy</h2>
+    <p>If the app ever changes in a way that affects privacy, we will update this page and the effective date at the top. Any change that introduces data collection would also be reflected in the Data safety section of the app's Google Play listing before it takes effect.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">10</span>Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact Abbott Links at:</p>
+    <p><strong>Email:</strong> <a href="mailto:abbottlinks7@gmail.com">abbottlinks7</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Abbott Links. HabitPulse (com.abbottlinks.habitpulse).
+  </footer>
+</div>
+</body>
+</html>
